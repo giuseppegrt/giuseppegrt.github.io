@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#0e1110" />
+  <title>Spotify Playlists | Side B | Giuseppe Gruttad'Auria</title>
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="../css/sideb.css" />
+  <link rel="stylesheet" href="../css/music.css" />
+  <script src="./collection.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <nav class="wrap" aria-label="Side B">
+      <span class="brand">
+        <img src="../../favicon.svg" alt="" width="38" height="38" />
+        Side B
+      </span>
+      <a class="back" href="../index.html">
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg> Back to Side B
+      </a>
+    </nav>
+  </header>
+  <main class="music" id="main" tabindex="-1">
+    <h1 class="visually-hidden">Side B: Spotify playlists</h1>
+    <section class="spotlight" hidden aria-labelledby="featured-title">
+      <div class="wrap deck">
+        <div class="sleeve">
+          <img class="record" src="../assets/pressing.webp" alt="" width="1000" height="1000" />
+          <img class="jacket" alt="" width="900" height="900" />
+        </div>
+        <div class="selection">
+          <div class="imprint"><span class="stripes" aria-hidden="true"></span> Spotify playlists</div>
+          <div aria-live="polite" aria-atomic="true">
+            <h2 id="featured-title" tabindex="-1"></h2>
+            <p class="caption"></p>
+          </div>
+          <div class="listen">
+            <button type="button" id="listen" aria-controls="player" aria-expanded="false">
+              <svg class="play" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"/></svg><svg class="close" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg><span>Listen here</span>
+            </button>
+            <a class="spotify" target="_blank" rel="noopener noreferrer">Open in Spotify <svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+          </div>
+          <div id="player" hidden></div>
+          <div class="transport" role="group" aria-label="Browse playlists">
+            <button type="button" class="control" id="previous" aria-label="Previous playlist" title="Previous playlist"><svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><path d="m15 18-6-6 6-6"/></svg></button>
+            <span class="counter"></span>
+            <button type="button" class="control" id="next" aria-label="Next playlist" title="Next playlist"><svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><path d="m9 18 6-6-6-6"/></svg></button>
+            <button type="button" class="control" id="shuffle" aria-label="Random playlist" title="Random playlist"><svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><path d="m18 14 4 4-4 4"/><path d="m18 2 4 4-4 4"/><path d="M2 18h1.973a4 4 0 0 0 3.3-1.7l5.454-8.6a4 4 0 0 1 3.3-1.7H22"/><path d="M2 6h1.972a4 4 0 0 1 3.6 2.2"/><path d="M22 18h-6.041a4 4 0 0 1-3.3-1.8l-.359-.45"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="wrap library">
+      <div class="shelf">
+        <h2>The collection</h2>
+        <div class="filters" role="group" aria-label="Filter by mood" hidden>
+          <button type="button" data-mood="all" aria-pressed="true">All</button>
+          <button type="button" data-mood="energy" aria-pressed="false">Energy</button>
+          <button type="button" data-mood="night" aria-pressed="false">Night</button>
+          <button type="button" data-mood="easy" aria-pressed="false">Chill</button>
+          <button type="button" data-mood="road" aria-pressed="false">Travel</button>
+        </div>
+      </div>
+      <ul class="covers">
+        <li data-key="redline" data-mood="energy" style="--tone:#ff7857">
+          <a href="https://open.spotify.com/playlist/1hQdnrVcWHw5HTMd0C42Te?si=3e9d8d88275d48de" target="_blank" rel="noopener noreferrer">
+            <img src="../../img/spotify/thumbs/01_REDLINE.webp" data-cover="../../img/spotify/01_REDLINE.jpg" alt="" width="480" height="480" />
+            <h2>Redline<svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></h2>
+            <p>Music for moving past the limit.</p>
+          </a>
+        </li>
+        <li data-key="afterhours" data-mood="night" style="--tone:#afa6ff">
+          <a href="https://open.spotify.com/playlist/79Fi2P1TcKXSOtIjckoUye?si=05198b9b52b54e48" target="_blank" rel="noopener noreferrer">
+            <img src="../../img/spotify/thumbs/02_AFTERHOURS.webp" data-cover="../../img/spotify/02_AFTERHOURS.jpg" alt="" width="480" height="480" />
+            <h2>Afterhours<svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></h2>
+            <p>A soundtrack for thinking after dark.</p>
+          </a>
+        </li>
+        <li data-key="tropibarrio" data-mood="energy" style="--tone:#ff956b">
+          <a href="https://open.spotify.com/playlist/5ndhmAToTGWXqnFl47ETZw?si=31fb3de714984376" target="_blank" rel="noopener noreferrer">
+            <img src="../../img/spotify/thumbs/03_TROPIBARRIO.webp" data-cover="../../img/spotify/03_TROPIBARRIO.jpg" alt="" width="480" height="480" />
+            <h2>Tropibarrio<svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></h2>
+            <p>Street warmth with a dancing pulse.</p>
+          </a>
+        </li>
+        <li data-key="sampietrini" data-mood="road" style="--tone:#ffb766">
+          <a href="https://open.spotify.com/playlist/5xMb3mX8IZPSRHYI9RmICc?si=d3ae5ffd805c4f7a" target="_blank" rel="noopener noreferrer">
+            <img src="../../img/spotify/thumbs/04_SAMPIETRINI.webp" data-cover="../../img/spotify/04_SAMPIETRINI.jpg" alt="" width="480" height="480" />
+            <h2>Sampietrini<svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></h2>
+            <p>Italian streets remembered through sound.</p>
+          </a>
+        </li>
+        <li data-key="rock" data-mood="energy" style="--tone:#ff7667">
+          <a href="https://open.spotify.com/playlist/3L3ZK1OxpGbEOtRm1FqeD4?si=27b9fa8c8cf641dd" target="_blank" rel="noopener noreferrer">
+            <img src="../../img/spotify/thumbs/05_ROCK.webp" data-cover="../../img/spotify/05_ROCK.jpg" alt="" width="480" height="480" />
+            <h2>Rock<svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></h2>
+            <p>Guitar energy that still cuts through.</p>
+          </a>
+        </li>
+        <li data-key="feelgood" data-mood="easy" style="--tone:#64dcc0">
+          <a href="https://open.spotify.com/playlist/0R2gt0yL9VHn29RRZvaBD1?si=8a59be509bc84af4" target="_blank" rel="noopener noreferrer">
+            <img src="../../img/spotify/thumbs/06_FEELGOOD.webp" data-cover="../../img/spotify/06_FEELGOOD.jpg" alt="" width="480" height="480" loading="lazy" />
+            <h2>Feelgood<svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></h2>
+            <p>A gentle lift for the mood.</p>
+          </a>
+        </li>
+        <li data-key="spark" data-mood="energy" style="--tone:#c7acff">
+          <a href="https://open.spotify.com/playlist/3AGbgut4H5xUTUJetEDe6g?si=115ae9fc50e74f10" target="_blank" rel="noopener noreferrer">
+            <img src="../../img/spotify/thumbs/07_SPARK.webp" data-cover="../../img/spotify/07_SPARK.jpg" alt="" width="480" height="480" loading="lazy" />
+            <h2>Spark<svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></h2>
+            <p>Bright sound for picking up speed.</p>
+          </a>
+        </li>
+        <li data-key="n8" data-mood="night" style="--tone:#93d9bf">
+          <a href="https://open.spotify.com/playlist/3FBZZONY2hHFDifgVOnIPT?si=d8acdf0e7cd34424" target="_blank" rel="noopener noreferrer">
+            <img src="../../img/spotify/thumbs/08_n8.webp" data-cover="../../img/spotify/08_n8.jpg" alt="" width="480" height="480" loading="lazy" />
+            <h2>n.8<svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></h2>
+            <p>Quiet music for a wider mind.</p>
+          </a>
+        </li>
+        <li data-key="saudade" data-mood="easy" style="--tone:#89bfff">
+          <a href="https://open.spotify.com/playlist/0C9CC3nC8CDHf5nhTv0cvg?si=3ddfc32e7d6c417c" target="_blank" rel="noopener noreferrer">
+            <img src="../../img/spotify/thumbs/09_SAUDADE.webp" data-cover="../../img/spotify/09_SAUDADE.jpg" alt="" width="480" height="480" loading="lazy" />
+            <h2>Saudade<svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></h2>
+            <p>Longing held softly in the air.</p>
+          </a>
+        </li>
+        <li data-key="eclipse" data-mood="night" style="--tone:#ffa3c5">
+          <a href="https://open.spotify.com/playlist/3Qap9EvkNmIqiij9LwqIGO?si=fa1b4b7e06704b86" target="_blank" rel="noopener noreferrer">
+            <img src="../../img/spotify/thumbs/10_ECLIPSE.webp" data-cover="../../img/spotify/10_ECLIPSE.jpg" alt="" width="480" height="480" loading="lazy" />
+            <h2>Eclipse<svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></h2>
+            <p>Beauty with a shadow across it.</p>
+          </a>
+        </li>
+        <li data-key="outlaw" data-mood="road" style="--tone:#ffa059">
+          <a href="https://open.spotify.com/playlist/2KCFwq7UhtWYC9iSfq7g6z?si=2b9f0ef134584b9f" target="_blank" rel="noopener noreferrer">
+            <img src="../../img/spotify/thumbs/11_OUTLAW.webp" data-cover="../../img/spotify/11_OUTLAW.jpg" alt="" width="480" height="480" loading="lazy" />
+            <h2>Outlaw<svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></h2>
+            <p>Music for choosing your own road.</p>
+          </a>
+        </li>
+        <li data-key="kaleidoscope" data-mood="night" style="--tone:#b9b0ff">
+          <a href="https://open.spotify.com/playlist/3OmXTj6Qyk9tL8IICU8xCC?si=1ef2d8c4badf41c9" target="_blank" rel="noopener noreferrer">
+            <img src="../../img/spotify/thumbs/12_KALEIDOSCOPE.webp" data-cover="../../img/spotify/12_KALEIDOSCOPE.jpg" alt="" width="480" height="480" loading="lazy" />
+            <h2>Kaleidoscope<svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></h2>
+            <p>Sound that keeps changing shape.</p>
+          </a>
+        </li>
+        <li data-key="brisa" data-mood="easy" style="--tone:#6bdbc5">
+          <a href="https://open.spotify.com/playlist/4o38Zj4VZVkxWneY8ea4pU?si=04017771be4144b8" target="_blank" rel="noopener noreferrer">
+            <img src="../../img/spotify/thumbs/13_BRISA.webp" data-cover="../../img/spotify/13_BRISA.jpg" alt="" width="480" height="480" loading="lazy" />
+            <h2>Brisa<svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></h2>
+            <p>A warm breeze before sunset.</p>
+          </a>
+        </li>
+        <li data-key="amor" data-mood="easy" style="--tone:#ff8ba4">
+          <a href="https://open.spotify.com/playlist/3f2qva5Kj4WaTLkZJzytPU?si=b3f7616055ea4621" target="_blank" rel="noopener noreferrer">
+            <img src="../../img/spotify/thumbs/14_AMOR.webp" data-cover="../../img/spotify/14_AMOR.jpg" alt="" width="480" height="480" loading="lazy" />
+            <h2>Amor<svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></h2>
+            <p>Love where words fall short.</p>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </main>
+  <footer class="wrap">
+    <small>&copy; Giuseppe Gruttad'Auria</small>
+    <span class="stripes" aria-hidden="true"></span>
+  </footer>
+</body>
+</html>
