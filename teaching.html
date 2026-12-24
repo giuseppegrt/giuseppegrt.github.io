@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Teaching | Giuseppe Gruttad'Auria</title>
+  <meta name="description" content="Giuseppe Gruttad'Auria on teaching econometrics in R, statistics, and quantitative methods, from choosing a model to explaining what the evidence supports." />
+  <link rel="canonical" href="https://gruttadauria.com/teaching.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Giuseppe Gruttad'Auria" />
+  <meta property="og:title" content="Teaching | Giuseppe Gruttad'Auria" />
+  <meta property="og:description" content="Can one point change a trend? Giuseppe Gruttad'Auria on teaching students to question assumptions, interpret results, and explain uncertainty." />
+  <meta property="og:url" content="https://gruttadauria.com/teaching.html" />
+  <meta property="og:image" content="https://gruttadauria.com/preview.png" />
+  <meta property="og:image:width" content="1779" />
+  <meta property="og:image:height" content="918" />
+  <meta property="og:image:alt" content="Giuseppe Gruttad'Auria personal website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Teaching | Giuseppe Gruttad'Auria" />
+  <meta name="twitter:description" content="Can one point change a trend? Giuseppe Gruttad'Auria on teaching students to question assumptions, interpret results, and explain uncertainty." />
+  <meta name="twitter:image" content="https://gruttadauria.com/preview.png" />
+  <meta name="twitter:image:alt" content="Giuseppe Gruttad'Auria personal website" />
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <script defer src="./js/site.js"></script>
+</head>
+<body>
+  <!-- shared:navigation -->
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <nav class="site-nav journal-nav" aria-label="Main navigation">
+    <a class="nav-brand" href="./index.html" aria-label="Giuseppe Gruttad'Auria home">
+      <img src="./favicon.svg" alt="" width="34" height="34" />
+    </a>
+    <details class="nav-menu">
+      <summary class="menu-toggle" aria-label="Teaching, menu">
+        <img src="./favicon.svg" alt="" class="menu-mark" aria-hidden="true" />
+        <span class="current-page">Teaching</span>
+        <span class="menu-icon" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+      </summary>
+
+      <div class="dropdown">
+        <a href="./index.html">Home</a>
+        <a href="./research.html">Research</a>
+        <a href="./vizcheck.html">VizCheck</a>
+        <a href="./teaching.html" class="active" aria-current="page">Teaching</a>
+        <a href="./cv.html">CV</a>
+        <a href="./news.html">News</a>
+        <a href="./about-me.html">About me</a>
+      </div>
+    </details>
+  </nav>
+  <!-- /shared:navigation -->
+
+  <main class="wrap" id="main-content" tabindex="-1">
+    <div class="card">
+      <h1>Teaching</h1>
+      <p class="subtitle">Econometrics and quantitative methods</p>
+
+      <div class="intro teaching-intro">
+        <p>
+          I want students to understand not only how to obtain a result, but also
+          what makes it credible. When teaching quantitative methods, I encourage
+          them to question assumptions, interpret evidence, and consider how
+          analytical choices influence the conclusions they draw.
+        </p>
+
+        <figure class="teaching-example">
+          <figcaption>Can one point change a trend?</figcaption>
+          <ol role="list">
+            <li>
+              <svg viewBox="0 0 100 60" aria-hidden="true" focusable="false">
+                <path id="plot-axes" d="M2 3V58H99" fill="none" stroke="#82a494" stroke-width="1.2"/>
+                <g id="observations">
+                  <circle cx="9" cy="50" r="2.9"/><circle cx="20" cy="39" r="2.9"/>
+                  <circle cx="29" cy="47" r="2.9"/><circle cx="37" cy="30" r="2.9"/>
+                  <circle cx="45" cy="37" r="2.9"/><circle cx="53" cy="20" r="2.9"/>
+                  <circle cx="65" cy="25" r="2.9"/><circle cx="74" cy="11" r="2.9"/>
+                </g>
+                <circle class="influential-point" cx="92" cy="50" r="4"/>
+              </svg>
+              <strong>Explore the data</strong>
+              <span>One observation stands out from the upward pattern.</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 100 60" aria-hidden="true" focusable="false">
+                <use href="#plot-axes"/>
+                <!-- Least-squares fits use the plotted coordinates, with and without the ninth point. -->
+                <path id="full-fit" d="M9 41.60 92 25.77" stroke="currentColor" stroke-width="2"/>
+                <use href="#observations"/>
+                <circle class="influential-point" cx="92" cy="50" r="4"/>
+              </svg>
+              <strong>Fit a model</strong>
+              <span>With all nine observations, the fitted line rises gently.</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 100 60" aria-hidden="true" focusable="false">
+                <use href="#plot-axes"/>
+                <use href="#full-fit" stroke-dasharray="3 4" opacity=".6"/>
+                <path d="M9 50.11 74 14.64" stroke="currentColor" stroke-width="2"/>
+                <use href="#observations"/>
+              </svg>
+              <strong>Check the result</strong>
+              <span>Without that observation, the fitted line becomes steeper.</span>
+            </li>
+          </ol>
+          <p>
+            The relationship remains positive, but its estimated slope changes.
+            Does that justify removing the observation?
+          </p>
+          <p>
+            It could be a recording error, a rare event, or a clue that the model
+            misses something. What would you investigate before drawing a conclusion?
+          </p>
+        </figure>
+      </div>
+
+      <section class="section teaching-group" aria-labelledby="unine-title">
+        <h2 id="unine-title">University of Neuch&acirc;tel</h2>
+        <p class="course-place">Faculty of Economics and Business (SECO)</p>
+
+        <div class="teaching-list">
+          <article class="teaching-item">
+            <div class="teaching-meta">
+              <span>Lecturer</span>
+              <span>Autumn semesters<br />2023&ndash;24 to 2025&ndash;26</span>
+            </div>
+
+            <div class="teaching-content">
+              <h3>Econometrics <span lang="fr">(&Eacute;conom&eacute;trie TP)</span></h3>
+              <p>
+                I designed and led the practical sessions of this undergraduate course
+                in French, in coordination with the professor responsible for the lectures.
+              </p>
+              <p>
+                Each week, students worked on a problem set before class. We discussed
+                their approaches, worked through the solutions, and examined how
+                econometric concepts apply to real-world data. After each session,
+                I shared worked solutions and annotated <strong>R</strong> scripts
+                to support independent learning.
+              </p>
+
+              <details class="course-details">
+                <summary>Topics and skills</summary>
+                <ul class="course-details-body">
+                  <li>Estimate linear regression models and interpret coefficients and their uncertainty.</li>
+                  <li>Conduct statistical inference and evaluate model assumptions.</li>
+                  <li>Examine residuals and identify influential observations.</li>
+                  <li>Explore generalized regression models, heteroskedasticity, and autocorrelation.</li>
+                  <li>Compare estimators and assess their properties.</li>
+                  <li>Critically evaluate the use of econometric methods in empirical research.</li>
+                </ul>
+              </details>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section teaching-group" aria-labelledby="upo-title">
+        <h2 id="upo-title">University of Eastern Piedmont (UPO)</h2>
+        <p class="course-place">
+          Department of Law and Political, Economic, and Social Sciences (DIGSPES), Alessandria
+        </p>
+
+        <div class="teaching-list">
+          <article class="teaching-item">
+            <div class="teaching-meta">
+              <span>Teaching Assistant</span>
+              <span>Autumn semester<br />2020&ndash;21</span>
+            </div>
+
+            <div class="teaching-content">
+              <h3>Quantitative Methods II</h3>
+              <p>
+                I led practical sessions in Italian for a master&rsquo;s-level course
+                in mathematical methods for economics. We worked through exercises
+                in calculus, linear algebra, and constrained and unconstrained
+                optimization, focusing on the reasoning behind each solution and
+                its economic applications.
+              </p>
+            </div>
+          </article>
+
+          <article class="teaching-item">
+            <div class="teaching-meta">
+              <span>Tutor</span>
+              <span><time datetime="2020-09">September 2020</time> to <time datetime="2022-04">April 2022</time></span>
+            </div>
+
+            <div class="teaching-content">
+              <h3>Statistics and Quantitative Methods</h3>
+              <p>
+                I supported students in statistics, economic statistics, mathematical
+                methods, and quantitative methods, primarily through individual
+                sessions and occasionally in small groups.
+              </p>
+              <p>
+                Working in Italian, I adapted explanations and exercises from existing
+                course materials to address students&rsquo; specific questions, often
+                in preparation for exams.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- shared:footer -->
+  <footer class="site-footer" aria-label="Site information">
+    <a href="./privacy.html">Privacy</a>
+    <span class="footer-separator" aria-hidden="true"></span>
+    <span class="footer-name">&copy; <span data-current-year>2026</span> Giuseppe Gruttad'Auria</span>
+    <span class="footer-separator" aria-hidden="true"></span>
+    <span class="footer-updated">Updated: <span data-last-updated>&mdash;</span></span>
+  </footer>
+  <!-- /shared:footer -->
+</body>
+</html>

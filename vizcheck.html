@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VizCheck | Giuseppe Gruttad'Auria</title>
+  <meta name="description" content="How my doctoral research on visual information and beliefs led me to develop VizCheck. Two headlines about the same bike trips illustrate the question behind it." />
+  <link rel="canonical" href="https://gruttadauria.com/vizcheck.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Giuseppe Gruttad'Auria" />
+  <meta property="og:title" content="VizCheck | When I make a chart, do you see what I see?" />
+  <meta property="og:description" content="How my doctoral research on visual information and beliefs led me to develop VizCheck. Two headlines about the same bike trips illustrate the question behind it." />
+  <meta property="og:url" content="https://gruttadauria.com/vizcheck.html" />
+  <meta property="og:image" content="https://gruttadauria.com/img/projects/vizcheck-social.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="VizCheck’s folded green line and wordmark above six translucent bars." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="VizCheck | When I make a chart, do you see what I see?" />
+  <meta name="twitter:description" content="How my doctoral research on visual information and beliefs led me to develop VizCheck. Two headlines about the same bike trips illustrate the question behind it." />
+  <meta name="twitter:image" content="https://gruttadauria.com/img/projects/vizcheck-social.png" />
+  <meta name="twitter:image:alt" content="VizCheck’s folded green line and wordmark above six translucent bars." />
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <script defer src="./js/site.js"></script>
+</head>
+<body class="journal">
+  <!-- shared:navigation -->
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <nav class="site-nav journal-nav" aria-label="Main navigation">
+    <a class="nav-brand" href="./index.html" aria-label="Giuseppe Gruttad'Auria home">
+      <img src="./favicon.svg" alt="" width="34" height="34" />
+    </a>
+    <details class="nav-menu">
+      <summary class="menu-toggle" aria-label="VizCheck, menu">
+        <img src="./favicon.svg" alt="" class="menu-mark" aria-hidden="true" />
+        <span class="current-page">VizCheck</span>
+        <span class="menu-icon" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+      </summary>
+
+      <div class="dropdown">
+        <a href="./index.html">Home</a>
+        <a href="./research.html">Research</a>
+        <a href="./vizcheck.html" class="active" aria-current="page">VizCheck</a>
+        <a href="./teaching.html">Teaching</a>
+        <a href="./cv.html">CV</a>
+        <a href="./news.html">News</a>
+        <a href="./about-me.html">About me</a>
+      </div>
+    </details>
+  </nav>
+  <!-- /shared:navigation -->
+
+  <main class="journal-wrap vizcheck-page" id="main-content" tabindex="-1">
+    <header class="vizcheck-intro">
+      <h1 id="vizcheck-title">
+        <img class="vizcheck-logo" src="./img/projects/vizcheck-lockup.webp"
+          srcset="./img/projects/vizcheck-lockup-336.webp 336w, ./img/projects/vizcheck-lockup.webp 672w"
+          sizes="(max-width: 720px) 200px, 232px" alt="VizCheck" width="672" height="192"
+          decoding="async" fetchpriority="high" />
+      </h1>
+      <p class="vizcheck-label">Independent research project</p>
+      <p class="vizcheck-statement">When I make a chart, <em>do you see what I see?</em></p>
+      <p>My doctoral research explores how people make sense of visual information and how it shapes their beliefs.</p>
+      <p>I started VizCheck to explore how we can check what a chart communicates before we publish it.</p>
+    </header>
+
+    <section class="journal-section bike-example" aria-labelledby="bike-question">
+      <div>
+        <h2 id="bike-question">Two ways to tell <em>the same story</em></h2>
+        <p>On Monday, 30 of 100 trips to a library were by bike. On Tuesday, the share fell to 24%.</p>
+        <fieldset class="bike-totals" hidden>
+          <legend>Change Tuesday’s total trips</legend>
+          <div>
+            <label><input type="radio" name="trip-total" value="100" /><span>100</span></label>
+            <label><input type="radio" name="trip-total" value="125" /><span>125</span></label>
+            <label><input type="radio" name="trip-total" value="150" checked /><span>150</span></label>
+          </div>
+          <p class="bike-quick" aria-hidden="true"></p>
+        </fieldset>
+      </div>
+      <div>
+        <div class="bike-live" hidden>
+          <div class="bike-figures">
+            <figure>
+              <figcaption>Share by bike</figcaption>
+              <dl>
+                <dt>Monday</dt>
+                <dd style="--value: 30"><span>30%</span></dd>
+                <dt>Tuesday</dt>
+                <dd style="--value: 24"><span>24%</span></dd>
+              </dl>
+              <p class="bike-headline">Cycling’s share of trips falls</p>
+            </figure>
+            <figure>
+              <figcaption>Bike trips</figcaption>
+              <dl>
+                <dt>Monday</dt>
+                <dd style="--value: 30"><span>30</span></dd>
+                <dt>Tuesday</dt>
+                <dd id="tuesday-count"><span></span></dd>
+              </dl>
+              <output class="bike-headline" aria-live="polite" aria-atomic="true"><span class="bike-context"></span> <span></span></output>
+            </figure>
+          </div>
+        </div>
+        <table class="bike-fallback">
+          <caption>Cycling’s share of trips falls</caption>
+          <thead>
+            <tr>
+              <th scope="col">Total trips<span> on Tuesday</span></th>
+              <th scope="col">By bike<span> (24%)</span></th>
+              <th scope="col">Headline<span> for each total</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">100</th><td>24</td><td>Six fewer trips by bike</td></tr>
+            <tr><th scope="row">125</th><td>30</td><td>Bike trips remain unchanged</td></tr>
+            <tr><th scope="row">150</th><td>36</td><td>Six more trips by bike</td></tr>
+          </tbody>
+        </table>
+        <details>
+          <summary>How the numbers work</summary>
+          <div class="project-note">
+            <p>The share fell by 6 percentage points, from 30% to 24%. That is a 20% decrease relative to the original share.</p>
+            <p class="bike-calculation bike-selected"></p>
+            <p class="bike-fallback">Multiply each Tuesday total by 24% to find the number of bike trips.</p>
+          </div>
+        </details>
+      </div>
+      <p class="bike-selected">Both statements are accurate. But would you come away with the same impression if you read only one of them?</p>
+      <p class="bike-fallback">Compare each headline in the table with the one about cycling’s share. Would they leave you with the same impression?</p>
+    </section>
+
+    <section class="journal-section" aria-labelledby="vizcheck-prototype">
+      <h2 id="vizcheck-prototype">From research to <em>a working prototype</em></h2>
+      <p>What interests me is the distance between what we intend to communicate, what the data support, and what people actually take away.</p>
+      <div class="vizcheck-readings">
+        <figure>
+          <svg class="focus-line" viewBox="0 0 174 102" width="174" height="102" role="img"
+            aria-label="The first and last points highlight an overall rise.">
+            <defs>
+              <g id="reading-background">
+                <path class="focus-guides" d="M9 20H165 M9 50H165 M9 80H165"/>
+                <path fill="var(--surface-muted)" stroke="none" d="M15 75L39 56L63 63L87 36L111 19L135 29L159 45V83H15Z"/>
+              </g>
+              <path id="reading-series" d="M15 75L39 56L63 63L87 36L111 19L135 29L159 45"/>
+            </defs>
+            <use href="#reading-background"/>
+            <use href="#reading-series" stroke="var(--figure-sage)" stroke-width="1.8"/>
+            <path d="M15 75L159 45" stroke-dasharray="3 4" stroke-width="1.45"/>
+            <circle cx="15" cy="75" r="5" fill="var(--home-paper)"/>
+            <circle cx="159" cy="45" r="5" fill="currentColor" stroke="none"/>
+          </svg>
+          <figcaption>
+            <h3>The author</h3>
+            <p>What do I want to communicate?</p>
+          </figcaption>
+        </figure>
+        <figure>
+          <svg class="focus-line" viewBox="0 0 174 102" width="174" height="102" role="img"
+            aria-label="The full series rises unevenly to a peak, then falls, ending above its starting point.">
+            <use href="#reading-background"/>
+            <use href="#reading-series"/>
+            <g fill="var(--home-paper)">
+              <circle cx="15" cy="75" r="3.3"/><circle cx="39" cy="56" r="3.3"/>
+              <circle cx="63" cy="63" r="3.3"/><circle cx="87" cy="36" r="3.3"/>
+              <circle cx="111" cy="19" r="3.3"/><circle cx="135" cy="29" r="3.3"/>
+              <circle cx="159" cy="45" r="3.3"/>
+            </g>
+          </svg>
+          <figcaption>
+            <h3>The chart</h3>
+            <p>What do the figures support?</p>
+          </figcaption>
+        </figure>
+        <figure>
+          <svg class="focus-line" viewBox="0 0 174 102" width="174" height="102" role="img"
+            aria-label="The same series, now highlighting the decline from the peak to the last point.">
+            <use href="#reading-background"/>
+            <use href="#reading-series" stroke="var(--figure-sage)" stroke-width="1.8"/>
+            <path d="M111 19L135 29L159 45"/>
+            <path d="M111 19H159V45" stroke-dasharray="3 4" stroke-width="1.45"/>
+            <circle cx="111" cy="19" r="5" fill="var(--home-paper)"/>
+            <circle cx="159" cy="45" r="5" fill="currentColor" stroke="none"/>
+          </svg>
+          <figcaption>
+            <h3>The reader</h3>
+            <p>What do you take away?</p>
+          </figcaption>
+        </figure>
+      </div>
+      <p>I am developing VizCheck independently, bringing together behavioral research, quantitative analysis, and interactive design.</p>
+      <p>The prototype helps people examine the evidence behind a claim and compare different ways of presenting it. Whether these choices improve understanding is a question to investigate with readers.</p>
+    </section>
+
+    <section class="journal-section" id="partner-program" aria-labelledby="vizcheck-partners-title">
+      <h2 id="vizcheck-partners-title">See VizCheck <em>in practice</em></h2>
+      <p>Which years would you compare to check a headline about declining birth numbers in Switzerland? <span id="vizcheck-explore">Explore the figures as a reader,</span> then <span id="vizcheck-studio">reconsider the chart as its author.</span></p>
+      <a class="home-link" id="partner-contact" href="https://vizcheck.org/#example" target="_blank" rel="noopener noreferrer">
+        Try the interactive example
+        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24"><path d="M7 7h10v10M7 17 17 7"/></svg>
+      </a>
+    </section>
+  </main>
+
+  <!-- shared:footer -->
+  <footer class="site-footer" aria-label="Site information">
+    <a href="./privacy.html">Privacy</a>
+    <span class="footer-separator" aria-hidden="true"></span>
+    <span class="footer-name">&copy; <span data-current-year>2026</span> Giuseppe Gruttad'Auria</span>
+    <span class="footer-separator" aria-hidden="true"></span>
+    <span class="footer-updated">Updated: <span data-last-updated>&mdash;</span></span>
+  </footer>
+  <!-- /shared:footer -->
+</body>
+</html>
